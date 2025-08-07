@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$OTTO</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="shit stuff.jpg" alt="Logo" class="logo"/>
+    </div>
+    <h1 class="title">$GRAYONS</h1>
+    <p class="description">
+        Mmm grayons… 🤤🖍<br>
+A brainlet and 4chan meme brought back to life in the form of digital currency.<br> Destined to rise amongst the ranks as an elite asset amongst the crypto giants.<br>
+
+If you don’t buy now, you’ll regret it for the rest of your life.<br>
+
+Because when those gandles go green….. they’ll never stop!
+    </p>
+
+    <div class="ca-box" onclick="copyCA()">
+        <span id="ca">CA: (Tap to Copy)</span>
+        <span class="copy-tooltip">Tap to Copy</span>
+    </div>
+
+    <section class="roadmap-section">
+        <h2 class="roadmap-title">Roadmap</h2>
+        <div class="roadmap">
+            <div class="roadmap-item" onclick="toggleExplanation(this)">
+                <h3>Phase 1: Launch</h3>
+                <p class="explanation">Token launch on Solana, website live, and social portals opened to the public.</p>
+            </div>
+            <div class="roadmap-item" onclick="toggleExplanation(this)">
+                <h3>Phase 2: Hype Ignition</h3>
+                <p class="explanation">Community raids, influencers on boarded, memes and momentum build-up</p> 
+            </div>
+            <div class="roadmap-item" onclick="toggleExplanation(this)">
+                <h3>Phase 3: Listing</h3>
+                <p class="explanation">Apply for listings on Solscan, Gecko, and CMC. Liquidity stabilization begins</p>
+            </div>
+            <div class="roadmap-item" onclick="toggleExplanation(this)">
+                <h3>Phase 4: Expansion</h3>
+                <p class="explanation">CEX listings, community voting, merchandise drop, and roadmap 2.0 reveal.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="social-icons">
+        <a href="https://t.me/ottosrevengeportal" target="_blank">
+            <image src="telegram.png" alt="telegram" class="icon"/>
+        </a>
+        <a href="https://dexscreener.com/solana/HRhpH7wz4rqGX7piw8xzA5E7req3ap5t9tnvEcgXuvPx" target="_blank">
+           <img src="dex.png" alt="Twitter" class="icon"/> 
+        </a>
+    </div>
+
+    <script>
+        function copyCA() {
+            const caText = document.getElementById("ca").innerText.replace("CA:","");
+            navigator.clipboard.writeText(caText);
+            alert("Contract address copied!");
+        }
+    </script>
+    <script>
+        function toggleExplanation(element) {
+            element.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

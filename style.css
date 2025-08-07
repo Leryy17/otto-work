@@ -1,0 +1,210 @@
+body {
+background-color: #000;
+font-family: Arial, sans-serif;
+color: #fff;
+justify-content: center;
+min-height: 100vh;
+margin: 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 20px;
+}
+
+.roadmap-container {
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.roadmap-title {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+.roadmap-phase {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px #0ff, inset 0 0 10px #0ff;
+    transition: all 0.3s ease-in-out;
+}
+
+.roadmap-phase:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #0ff, inset 0 0 15px #0ff, 0 0 #0ff;
+}
+
+/* Container for the entire roadmap section */
+.roadmap-section {
+    width: 90%;
+    max-width: 600px;
+}
+
+/* Styling for the main "Roadmap" title */
+.roadmap-title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: #0ff;
+    text-shadow: 
+                0 0 5px #0ff, 
+                0 0 10px #0ff, 
+                0 0 20px #0ff; /* The glowing effect */
+    margin-bottom: 2rem;            
+}
+
+ /* Container for all the roadmap items */
+ .roadmap {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+ }
+
+  /* Styling for each individual roadmap item box */
+  .roadmap-item {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px #0ff, inset 0 0 10px #0ff; /* The glowing box effect */
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+  }
+
+  /* A hover effect to make the boxes more interactive */
+  .roadmap-item:hover {
+    transform: translateY(-5px); /* Moves the box up slightly */
+    box-shadow: 0 0 15px #0ff, inset 0 0 15px #0ff, 0 0 30px #0ff;
+  }
+
+  /* Styling for the phase titles (e.g., "Phase 1: Launch") */
+  .roadmap-item h3 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+    margin: 0;
+  }
+  /* Styling for the explanation text */
+  .roadmap-item .explanation {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #fff;
+    display: flex;
+    transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  }
+
+  /* Class to show the explanation when the item is clicked */
+  .roadmap-item.active .eplanation {
+    display: flex;
+    max-height: 200px;
+    opacity: 1;
+  }
+
+.phase-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #0ff;
+    margin-bottom: 10px;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.phase-description {
+    font-size: 1em;
+    line-height: 1.5;
+    color: #fff;
+}
+
+.logo {
+    /* ... other styles for logo, like size and position ...*/
+    animation: float 3s ease-in-out infinite;
+    width: 100px;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+.title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 5em;
+    font-weight: bold;
+    animation: float 3s ease-out infinite;
+  
+  /* Text and shadow styling for the neon glow */
+  color: #0ff; /* Bright cyan color for the text */
+  text-shadow: 
+    0 0 5px #0ff, /* Inner, sharp glow */
+    0 0 10px #0ff, /* Wider, softer glow */
+    0 0 20px #0ff, /* Even wider glow */
+    0 0 40px #0ff, /* Very wide, faint glow */
+    0 0 80px #0ff; /* Farthest, softest glow */
+    
+  /* For centering and placement */
+  text-align: center;
+  margin: 50px auto;
+}
+
+/* Container for the social icons */
+.social-icons {
+    display: flex; /* Use flexbox to align items */
+    justify-content: center; /* Center the icons horizontally */
+    align-items: center; /* Center the icons vertically */
+    gap: 20px; /* Add space between the icons */
+    margin-top: 3rem; /* Add some space above the icons */
+    margin-bottom: 3rem;
+}
+
+/* Styling for the individual icon images */
+.social-icons .icon {
+    width: 50px; /* Set a fixed width for the icons */
+    height: auto; /* Maintain the aspect ratio */
+    border-radius: 50%; /* Make the Telegram icon round */
+    transition: all 0.3s ease-in-out; /* Add a smooth transition for hover effects */
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff; /* Apply the strong neon glow */
+}
+
+/* A hover effect to make the icons more interactive */
+.social-icons .icon:hover {
+    transform: scale(1.1); /* Make the icon slightly larger on hover */
+    box-shadow: 0 0 15px #0ff, 0 0 30px #0ff, 0 0 60px #0ff; /* Make the glow more intense */
+}
+
+/* Special styling for the X icon since it's not a round image */
+/* This ensures the glow still works without distorting the shape */
+.social-icons a:nth-child(2) .icon {
+    border-radius: 0;
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+.social-icons a:nth-child(2) .icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #0ff, 0 0 30px #0ff, 0 0 60px #0ff;
+}
